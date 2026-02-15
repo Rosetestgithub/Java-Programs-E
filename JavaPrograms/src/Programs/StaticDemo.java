@@ -15,7 +15,7 @@ System.out.println("Instance data value"+var2);
 
 public static void main(String[] args){
 StaticDemo sd=new StaticDemo();
-display();
+StaticDemo.display();
 sd.displayData();
 System.out.println(var1);
 System.out.println(sd.var2);
